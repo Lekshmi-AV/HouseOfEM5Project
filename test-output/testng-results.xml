@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-28T19:55:16 IST" name="Default suite" finished-at="2025-10-28T19:55:51 IST" duration-ms="35280">
+    <groups>
+    </groups>
+    <test started-at="2025-10-28T19:55:16 IST" name="Default test" finished-at="2025-10-28T19:55:51 IST" duration-ms="35280">
+      <class name="TestHofEM.HofEMTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:12 IST" name="setUp" finished-at="2025-10-28T19:55:16 IST" duration-ms="4056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:16 IST" name="beforeMthd" finished-at="2025-10-28T19:55:16 IST" duration-ms="66" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.titleVerification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method signature="titleVerification()[pri:1, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:16 IST" name="titleVerification" finished-at="2025-10-28T19:55:16 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleVerification -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:16 IST" name="afterMthd" finished-at="2025-10-28T19:55:16 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleVerification status=SUCCESS method=HofEMTest.titleVerification()[pri:1, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:16 IST" name="beforeMthd" finished-at="2025-10-28T19:55:16 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.clickLoginIcon() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method signature="clickLoginIcon()[pri:2, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:16 IST" name="clickLoginIcon" finished-at="2025-10-28T19:55:19 IST" duration-ms="2458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickLoginIcon -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:19 IST" name="afterMthd" finished-at="2025-10-28T19:55:19 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickLoginIcon status=SUCCESS method=HofEMTest.clickLoginIcon()[pri:2, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:19 IST" name="beforeMthd" finished-at="2025-10-28T19:55:19 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.userCredentials()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method signature="userCredentials()[pri:3, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:19 IST" name="userCredentials" finished-at="2025-10-28T19:55:19 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCredentials -->
+        <test-method signature="clickSignInBtn()[pri:4, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:19 IST" name="clickSignInBtn" finished-at="2025-10-28T19:55:23 IST" duration-ms="4453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSignInBtn -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:19 IST" name="afterMthd" finished-at="2025-10-28T19:55:19 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=userCredentials status=SUCCESS method=HofEMTest.userCredentials()[pri:3, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:19 IST" name="beforeMthd" finished-at="2025-10-28T19:55:19 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.clickSignInBtn()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:23 IST" name="afterMthd" finished-at="2025-10-28T19:55:23 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clickSignInBtn status=SUCCESS method=HofEMTest.clickSignInBtn()[pri:4, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:23 IST" name="beforeMthd" finished-at="2025-10-28T19:55:23 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.loginValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method signature="loginValidation()[pri:5, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:23 IST" name="loginValidation" finished-at="2025-10-28T19:55:23 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginValidation -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:23 IST" name="beforeMthd" finished-at="2025-10-28T19:55:23 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.collectionsMenuClick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:23 IST" name="afterMthd" finished-at="2025-10-28T19:55:23 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginValidation status=SUCCESS method=HofEMTest.loginValidation()[pri:5, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method signature="collectionsMenuClick()[pri:6, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:23 IST" name="collectionsMenuClick" finished-at="2025-10-28T19:55:26 IST" duration-ms="2670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- collectionsMenuClick -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:26 IST" name="afterMthd" finished-at="2025-10-28T19:55:26 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=collectionsMenuClick status=SUCCESS method=HofEMTest.collectionsMenuClick()[pri:6, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:26 IST" name="beforeMthd" finished-at="2025-10-28T19:55:26 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.sortingTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method signature="sortingTest()[pri:7, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:26 IST" name="sortingTest" finished-at="2025-10-28T19:55:27 IST" duration-ms="662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortingTest -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:27 IST" name="afterMthd" finished-at="2025-10-28T19:55:27 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=sortingTest status=SUCCESS method=HofEMTest.sortingTest()[pri:7, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:27 IST" name="beforeMthd" finished-at="2025-10-28T19:55:27 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.newArrivalItemClick() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method signature="newArrivalItemClick()[pri:8, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:27 IST" name="newArrivalItemClick" finished-at="2025-10-28T19:55:32 IST" duration-ms="4876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- newArrivalItemClick -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:32 IST" name="afterMthd" finished-at="2025-10-28T19:55:32 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=newArrivalItemClick status=SUCCESS method=HofEMTest.newArrivalItemClick()[pri:8, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="beforeMthd(java.lang.reflect.Method)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:32 IST" name="beforeMthd" finished-at="2025-10-28T19:55:32 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void TestHofEM.HofEMTest.YearlySampleSubMenu() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMthd -->
+        <test-method signature="YearlySampleSubMenu()[pri:9, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:32 IST" name="YearlySampleSubMenu" finished-at="2025-10-28T19:55:50 IST" duration-ms="18024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- YearlySampleSubMenu -->
+        <test-method is-config="true" signature="afterMthd(org.testng.ITestResult)[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:50 IST" name="afterMthd" finished-at="2025-10-28T19:55:50 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=YearlySampleSubMenu status=SUCCESS method=HofEMTest.YearlySampleSubMenu()[pri:9, instance:TestHofEM.HofEMTest@1623b78d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMthd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestHofEM.HofEMTest@1623b78d]" started-at="2025-10-28T19:55:50 IST" name="tearDown" finished-at="2025-10-28T19:55:51 IST" duration-ms="1418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestHofEM.HofEMTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
